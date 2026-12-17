@@ -1,0 +1,127 @@
+INSERT INTO adherent
+(id_adherent, nom, prenom, email, telephone, date_inscription, statut)
+VALUES
+(1, 'Alami', 'Ahmed', 'ahmed@gmail.com', '0611111111', '2026-12-15', 'actif'),
+(2, 'Darja', 'Kawtar', 'weeua d@gmail.com', '0700000000', '2026-12-16', 'suspendu'),
+(52, 'Alaoui', 'reda', 'reddaala@gmail.com', '0622222222', '2026-12-16', 'actif'),
+(53, 'Saidi', 'Amin', 'amin@gmail.com', '0633333333', '2026-12-16', 'actif'),
+(54, 'Lbakhti', 'Sara', 'sara@gmail.com', '0644444444', '2026-12-16', 'actif'),
+(55, 'loxom', 'Akram', 'lsona@gmail.com', '0666666666', '2026-12-16', 'actif'),
+(56, 'Wliya', 'Lobna', 'Karamila@gmail.com', '0677777777', '2026-12-16', 'actif'),
+(57, 'Ikerti', 'Nasim', 'a1b2c3d4e5@gmail.com', '0688888888', '2026-12-16', 'actif'),
+(58, 'Darja', 'Karim', 'a1b2c3d4e5f6@gmail.com', '0699999999', '2026-12-16', 'actif'),
+(59, 'Ziyani', 'Malak', 'a1b2c3d4e5f6g7@gmail.com', '0606060606', '2026-12-16', 'actif');
+
+INSERT INTO ouvrage
+(id_ouvrage, titre, auteur, isbn, annee_publication, nombre_exemplaires)
+VALUES
+(1, 'My way', 'Oussama El hadad', '148-574-04', 1998, 4),
+(2, 'The underworld', 'Oussama El hadad', '148-574-05', 2025, 2),
+(4, 'Secret in the shadows', 'Oussama El hadad', '148-574-06', 2023, 0),
+(5, 'Fake people', 'Oussama El hadad', '148-574-07', 2020, 0),
+(6, 'Game of thrones', 'George R. R. Martin', '178-7541-001', 1996, 16),
+(8, 'Monster', 'Naoki Urasawa', '178-7541-057', 1995, 6),
+(9, 'jujutsu kaisen', 'Gege Akutami', '178-7541-058', 2024, 10),
+(10, 'Attack on Titan', 'Hajime Isayama', '9784063842760', 2009, 7),
+(11, '1984', 'George Orwell', '9780451524935', 1949, 8),
+(12, 'Pride and Prejudice', 'Jane Austen', '9780141439518', 1813, 3),
+(13, 'The Da Vinci Code', 'Dan Brown', '9780307474278', 2003, 11),
+(14, 'The Hobbit', 'J.R.R. Tolkien', '9780547928227', 1937, 5),
+(15, 'The Little Prince', 'Antoine de Saint-Exupery', '9780156012195', 1943, 9),
+(16, 'Les Miserables', 'Victor Hugo', '9782253096344', 1862, 4),
+(17, 'L Etranger', 'Albert Camus', '9782070360024', 1942, 7),
+(18, 'Le Petit Nicolas', 'Rene Goscinny', '9782070364237', 1960, 6),
+(19, 'The Hunger Games', 'Suzanne Collins', '9780439023481', 2008, 8),
+(20, 'The Maze Runner', 'James Dashner', '9780385737951', 2009, 6),
+(21, 'Twilight', 'Stephenie Meyer', '9780316015844', 2005, 5),
+(22, 'Sherlock Holmes', 'Arthur Conan Doyle', '9780141034355', 1892, 7),
+(23, 'Dracula', 'Bram Stoker', '9780141439846', 1897, 4),
+(24, 'Frankenstein', 'Mary Shelley', '9780141439471', 1818, 5),
+(25, 'The Great Gatsby', 'F. Scott Fitzgerald', '9780743273565', 1925, 9),
+(26, 'The Catcher in the Rye', 'J.D. Salinger', '9780316769488', 1951, 6),
+(27, 'The Fault in Our Stars', 'John Green', '9780142424179', 2012, 7),
+(28, 'The Book Thief', 'Markus Zusak', '9780375842207', 2005, 4),
+(29, 'Dune', 'Frank Herbert', '9780441172719', 1965, 8),
+(30, 'The Chronicles of Narnia', 'C.S. Lewis', '9780066238500', 1950, 5),
+(31, 'Animal Farm', 'George Orwell', '9780451526342', 1945, 10),
+(32, 'The Kite Runner', 'Khaled Hosseini', '9781594631931', 2003, 6),
+(33, 'The Shining', 'Stephen King', '9780307743657', 1977, 3),
+(34, 'Zaki book', 'Zakariya bensaid', '178-7541-0578', 2026, 2),
+(35, 'How to be a failure', 'camil penaldo', '178-7541-05708', 2026, 547);
+
+INSERT INTO categorie
+(id_categorie, libelle, description)
+VALUES
+(1, 'Manga', 'Bandes dessinees japonaises'),
+(2, 'Fantasy', 'Mondes imaginaires et magie'),
+(3, 'Science-fiction', 'Technologies et mondes futuristes'),
+(4, 'Roman', 'Histoires et recits fictifs'),
+(5, 'Policier', 'Enquetes et mysteres criminels'),
+(6, 'Horreur', 'Histoires effrayantes et surnaturelles'),
+(7, 'Classique', 'Oeuvres litteraires classiques'),
+(8, 'Aventure', 'Voyages et aventures'),
+(9, 'Developpement personnel', 'Livres sur le developpement individuel'),
+(10, 'Drame', 'Histoires centrees sur les emotions et conflits humains');
+
+INSERT INTO ouvrage_categorie
+(id_ouvrage, id_categorie)
+VALUES
+(1, 4), 
+(2, 4),
+(4, 4),
+(5, 4),
+(8, 1),
+(9, 1),  
+(10, 1), 
+(6, 2),
+(14, 2), 
+(30, 2), 
+(21, 2), 
+(11, 3), 
+(19, 3), 
+(20, 3), 
+(29, 3), 
+(24, 3), 
+(13, 4), 
+(15, 4), 
+(18, 4), 
+(25, 4), 
+(26, 4), 
+(27, 4), 
+(28, 4), 
+(32, 4), 
+(34, 4), 
+(22, 5), 
+(23, 6), 
+(24, 6), 
+(33, 6), 
+(12, 7), 
+(16, 7), 
+(17, 7), 
+(31, 7), 
+(19, 8), 
+(20, 8), 
+(32, 8), 
+(35, 9), 
+(27, 10), 
+(28, 10), 
+(32, 10); 
+
+INSERT INTO pret
+(date_sortie, date_retour_prevue, date_retour_reelle, id_adherent, id_ouvrage)
+VALUES
+('2026-10-01', '2026-10-15', '2026-10-12', 1, 6),
+('2026-10-05', '2026-10-19', '2026-10-18', 2, 9),
+('2026-10-10', '2026-10-24', '2026-10-22', 52, 14),
+('2026-10-15', '2026-10-29', '2026-11-02', 53, 11),
+('2026-11-01', '2026-11-15', '2026-11-14', 54, 22),
+('2026-11-05', '2026-11-19', '2026-11-25', 55, 23),
+('2026-11-10', '2026-11-24', '2026-11-20', 56, 15),
+('2026-11-15', '2026-11-29', '2026-11-28', 57, 19),
+('2026-11-20', '2026-12-04', NULL, 58, 10),
+('2026-11-22', '2026-12-06', NULL, 59, 13),
+('2026-11-25', '2026-12-09', NULL, 1, 29),
+('2026-11-28', '2026-12-12', NULL, 52, 30),
+('2026-12-05', '2026-12-19', NULL, 53, 8),
+('2026-12-08', '2026-12-22', NULL, 54, 16),
+('2026-12-10', '2026-12-24', NULL, 55, 18);
